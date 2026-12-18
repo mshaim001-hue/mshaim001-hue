@@ -31,9 +31,47 @@ Based in Astana, Kazakhstan. Open to remote and international roles. Stack: Type
 ## Education
 
 - Tomorrow School (Astana Hub): completed the Go, JavaScript and Rust branches.
-- Superteam Kazakhstan: Solana for Developers, Level 1 and Level 2. Certificates pending.
+- Superteam Kazakhstan: Solana for Developers, Level 1 (October 2026) and Level 2 (November 2026). [Certificates](#certificates)
+
+## Certificates
+
+Superteam Kazakhstan: Solana for Developers, Level 1 (October 2026) and Level 2 (November 2026).
+
+[![Solana for Developers, Level 1](certificates/superteam-kz-solana-for-developers-level-1-2026-10-en.png)](certificates/superteam-kz-solana-for-developers-level-1-2026-10-en.pdf)
+[![Solana for Developers, Level 2](certificates/superteam-kz-solana-for-developers-level-2-2026-11-en.png)](certificates/superteam-kz-solana-for-developers-level-2-2026-11-en.pdf)
+
+- Level 1, October 2026: [English PDF](certificates/superteam-kz-solana-for-developers-level-1-2026-10-en.pdf), [Russian PDF](certificates/superteam-kz-solana-for-developers-level-1-2026-10-ru.pdf)
+- Level 2, November 2026: [English PDF](certificates/superteam-kz-solana-for-developers-level-2-2026-11-en.pdf), [Russian PDF](certificates/superteam-kz-solana-for-developers-level-2-2026-11-ru.pdf)
 
 ## Contact
 
 - LinkedIn: [linkedin.com/in/max-underdot](https://www.linkedin.com/in/max-underdot)
 - Telegram: [@underdot_dev](https://t.me/underdot_dev)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
